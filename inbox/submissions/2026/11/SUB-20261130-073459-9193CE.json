@@ -1,0 +1,72 @@
+{
+  "schema_version": 15,
+  "submission_id": "SUB-20261130-073459-9193CE",
+  "uploaded_at": "2026-11-30T07:34:59.454Z",
+  "captured_at": "2026-11-30T07:34:26.000Z",
+  "location": {
+    "status": "matched",
+    "matched_by": "berth_id",
+    "id": "LOC-002",
+    "area_id": "",
+    "name": "Brandstatt, Pupping",
+    "municipality": "",
+    "country": "Österreich",
+    "distance_m": null
+  },
+  "berth": {
+    "status": "matched",
+    "matched_by": "berth_id",
+    "id": "BER-000007",
+    "name": "Schiffsanlegestelle Brandstatt",
+    "short_name": "Brandstatt (Pupping)",
+    "station_number": "",
+    "location_id": "LOC-002",
+    "area_id": "BTA-002",
+    "municipality": "Pupping",
+    "country": "Österreich",
+    "river": "Donau",
+    "bank": "right",
+    "relative_to_reference": "",
+    "river_km": 2157,
+    "river_km_text": "2157,0 bis 2156,8+25",
+    "facility_type": "Güterkahn",
+    "mooring_order": "max. Breite 35 m",
+    "entry_count": 0,
+    "entry_height": "0,97 m",
+    "latitude": 48.3356765,
+    "longitude": 14.026657,
+    "address": "Brandstatt, 4070 Pupping",
+    "access_type": "public",
+    "source_url": "https://www.donauregion.at/kulturraum-donau/oesterreich-poi/detail/430002004/schiffsanlegestelle-brandstatt.html",
+    "source_checked_at": "2026-09-03"
+  },
+  "movement": "moored",
+  "alongside_position": 1,
+  "direction": "upstream",
+  "vessel_name_entered": "Scenic Jade",
+  "notes": "",
+  "observer_lat": 48.32417089661264,
+  "observer_lon": 14.02770398225784,
+  "photos": [],
+  "workflow": {
+    "status": "new",
+    "auto": {
+      "vessel_match": {
+        "status": "unmatched",
+        "vessel_id": "",
+        "matched_by": "",
+        "candidate_count": 0,
+        "candidate_ids": [],
+        "matched_value": "",
+        "normalized_input": "scenic jade"
+      }
+    },
+    "review": {
+      "reviewed": false,
+      "reviewed_at": "",
+      "vessel_id": "",
+      "decision": "",
+      "notes": ""
+    }
+  }
+}
