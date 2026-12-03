@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-11-18T15:08:31.000Z",
+  "updated_at": "2026-11-30T07:34:26.000Z",
   "count": 192,
   "photos": [
     {
@@ -6598,8 +6598,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 142,
+  "sighting_count": 143,
   "sightings": [
+    {
+      "submission_id": "SUB-20261130-073459-9193CE",
+      "vessel_id": "VES-000166",
+      "vessel_name": "Scenic Jade",
+      "captured_at": "2026-11-30T07:34:26.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "berth_id",
+        "id": "LOC-002",
+        "area_id": "",
+        "name": "Brandstatt, Pupping",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": null
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000007",
+        "name": "Schiffsanlegestelle Brandstatt",
+        "short_name": "Brandstatt (Pupping)",
+        "station_number": ""
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.4,
+      "direction": "upstream",
+      "photo_count": 0
+    },
     {
       "submission_id": "SUB-20261118-150940-14CE3C",
       "vessel_id": "VES-000165",
