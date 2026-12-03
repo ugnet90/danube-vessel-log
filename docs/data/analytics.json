@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-18T16:04:20.628079Z",
-  "source_updated_at": "2026-11-18T16:04:02.256Z",
+  "generated_at": "2026-12-03T07:14:04.826064Z",
+  "source_updated_at": "2026-12-03T07:13:45.282Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 142,
-    "vessel_count": 65,
+    "record_count": 143,
+    "vessel_count": 66,
     "date_min": "2026-07-19",
-    "date_max": "2026-11-18",
+    "date_max": "2026-11-30",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -271,6 +271,12 @@
         "cruise_brand": ""
       },
       {
+        "id": "VES-000166",
+        "name": "Scenic Jade",
+        "operator": "Scenic Tours",
+        "cruise_brand": ""
+      },
+      {
         "id": "VES-000129",
         "name": "Scenic Opal",
         "operator": "Scenic Tours",
@@ -407,9 +413,17 @@
       {
         "id": "BTA-001",
         "name": "Linz"
+      },
+      {
+        "id": "BTA-002",
+        "name": "Pupping"
       }
     ],
     "berths": [
+      {
+        "id": "BER-000007",
+        "name": "Brandstatt (Pupping)"
+      },
       {
         "id": "BER-000005",
         "name": "Linz 1 – Brucknerhaus"
@@ -463,6 +477,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000166",
+      "vessel_name": "Scenic Jade",
+      "operator": "Scenic Tours",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "MT",
+      "status": "active",
+      "captured_at": "2026-11-30T07:34:26.000Z",
+      "local_date": "2026-11-30",
+      "local_month": "2026-11",
+      "local_year": 2026,
+      "weekday": 0,
+      "hour": 8,
+      "location_reference_id": "LOC-002",
+      "location_reference_name": "Brandstatt, Pupping",
+      "location_area_id": "BTA-002",
+      "location_area_name": "Pupping",
+      "municipality": "Pupping",
+      "country": "Österreich",
+      "berth_id": "BER-000007",
+      "berth_name": "Schiffsanlegestelle Brandstatt",
+      "berth_short_name": "Brandstatt (Pupping)",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 0
+    },
     {
       "vessel_id": "VES-000165",
       "vessel_name": "Riverside Mozart",
