@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T07:14:18.474539Z",
+  "generated_at": "2026-12-03T07:23:52.345713Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -32,14 +32,14 @@
     "operations.home_port": "Heimathafen"
   },
   "summary": {
-    "vessels_total": 66,
-    "vessels_incomplete": 66,
+    "vessels_total": 67,
+    "vessels_incomplete": 67,
     "vessels_complete": 0,
     "candidate_matches": 0,
     "matched_no_new_data": 44,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 0,
+    "lookup_errors": 1,
     "suggestions_total": 0
   },
   "vessels": [
@@ -3154,6 +3154,80 @@
         "provider": "wikidata",
         "status": "no_match",
         "error": "",
+        "warnings": [],
+        "accepted_qid": "",
+        "rejected_qids": [],
+        "candidates": []
+      }
+    },
+    {
+      "vessel_id": "VES-000167",
+      "name": "Albertina",
+      "environment": "production",
+      "json_path": "data/vessels/VES-000167.json",
+      "missing_fields": [
+        {
+          "field": "identity.imo",
+          "label": "IMO"
+        },
+        {
+          "field": "identity.eni",
+          "label": "ENI"
+        },
+        {
+          "field": "classification.flag",
+          "label": "Flagge"
+        },
+        {
+          "field": "technical.year_built",
+          "label": "Baujahr"
+        },
+        {
+          "field": "technical.shipyard",
+          "label": "Werft"
+        },
+        {
+          "field": "technical.length_m",
+          "label": "Länge"
+        },
+        {
+          "field": "technical.width_m",
+          "label": "Breite"
+        },
+        {
+          "field": "technical.draft_m",
+          "label": "Tiefgang"
+        },
+        {
+          "field": "technical.passengers",
+          "label": "Passagiere"
+        },
+        {
+          "field": "operations.operator",
+          "label": "Betreiber"
+        },
+        {
+          "field": "operations.owner",
+          "label": "Eigentümer"
+        },
+        {
+          "field": "operations.manager",
+          "label": "Manager"
+        },
+        {
+          "field": "operations.cruise_brand",
+          "label": "Marke"
+        },
+        {
+          "field": "operations.home_port",
+          "label": "Heimathafen"
+        }
+      ],
+      "missing_count": 14,
+      "lookup": {
+        "provider": "wikidata",
+        "status": "lookup_error",
+        "error": "Wikidata Action API: maxlag: Waiting for wdqs1016: 7.4666666666667 seconds lagged.",
         "warnings": [],
         "accepted_qid": "",
         "rejected_qids": [],
