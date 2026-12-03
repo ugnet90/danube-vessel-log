@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:14:04.826064Z",
-  "source_updated_at": "2026-12-03T07:13:45.282Z",
+  "generated_at": "2026-12-03T07:23:36.685397Z",
+  "source_updated_at": "2026-12-03T07:23:17.723Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 143,
-    "vessel_count": 66,
+    "record_count": 144,
+    "vessel_count": 67,
     "date_min": "2026-07-19",
-    "date_max": "2026-11-30",
+    "date_max": "2026-12-03",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -46,6 +46,12 @@
         "id": "VES-000156",
         "name": "Adora",
         "operator": "Dunav Tours ( Phoenix Reisen )",
+        "cruise_brand": ""
+      },
+      {
+        "id": "VES-000167",
+        "name": "Albertina",
+        "operator": "",
         "cruise_brand": ""
       },
       {
@@ -477,6 +483,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000167",
+      "vessel_name": "Albertina",
+      "operator": "",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "",
+      "status": "active",
+      "captured_at": "2026-12-03T06:57:32.000Z",
+      "local_date": "2026-12-03",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 3,
+      "hour": 7,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000002",
+      "berth_name": "Schiffsanlegestelle Linz-Nibelungen",
+      "berth_short_name": "Linz-Nibelungen Nr. 12",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 0
+    },
     {
       "vessel_id": "VES-000166",
       "vessel_name": "Scenic Jade",
