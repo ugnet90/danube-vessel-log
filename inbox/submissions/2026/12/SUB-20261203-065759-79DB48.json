@@ -49,7 +49,7 @@
   "observer_lon": 14.290181034584,
   "photos": [],
   "workflow": {
-    "status": "new",
+    "status": "reviewed",
     "auto": {
       "vessel_match": {
         "status": "unmatched",
@@ -62,10 +62,10 @@
       }
     },
     "review": {
-      "reviewed": false,
-      "reviewed_at": "",
-      "vessel_id": "",
-      "decision": "",
+      "reviewed": true,
+      "reviewed_at": "2026-12-03T07:23:17.723Z",
+      "vessel_id": "VES-000167",
+      "decision": "created",
       "notes": ""
     }
   }

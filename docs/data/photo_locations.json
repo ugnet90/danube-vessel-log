@@ -1,6 +1,6 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-11-30T07:34:26.000Z",
+  "updated_at": "2026-12-03T06:57:32.000Z",
   "count": 192,
   "photos": [
     {
@@ -6598,8 +6598,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 143,
+  "sighting_count": 144,
   "sightings": [
+    {
+      "submission_id": "SUB-20261203-065759-79DB48",
+      "vessel_id": "VES-000167",
+      "vessel_name": "Albertina",
+      "captured_at": "2026-12-03T06:57:32.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 458
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": null,
+      "vessel_width_m": null,
+      "direction": "upstream",
+      "photo_count": 0
+    },
     {
       "submission_id": "SUB-20261130-073459-9193CE",
       "vessel_id": "VES-000166",
