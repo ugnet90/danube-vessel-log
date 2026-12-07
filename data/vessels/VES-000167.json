@@ -42,9 +42,10 @@
       "rejected_qids": [
         "Q371908",
         "Q383931",
-        "Q986243"
+        "Q986243",
+        "Q110465792"
       ],
-      "last_reviewed_at": "2026-12-07T07:41:45.424Z"
+      "last_reviewed_at": "2026-12-07T07:41:54.809Z"
     }
   },
   "media": {
@@ -56,7 +57,7 @@
     "environment": "production",
     "created_at": "2026-12-03T07:23:17.723Z",
     "created_from_submission_id": "SUB-20261203-065759-79DB48",
-    "updated_at": "2026-12-07T07:41:45.424Z",
+    "updated_at": "2026-12-07T07:41:54.809Z",
     "updated_by": "vessel-enrichment",
     "change_history": [
       {
@@ -140,6 +141,30 @@
               "Q371908",
               "Q383931",
               "Q986243"
+            ]
+          }
+        ]
+      },
+      {
+        "changed_at": "2026-12-07T07:41:54.809Z",
+        "changed_by": "vessel-enrichment",
+        "summary": "Wikidata-Kandidat Q110465792 als unpassend markiert",
+        "changed_fields": [
+          "enrichment.wikidata.rejected_qids"
+        ],
+        "changes": [
+          {
+            "field": "enrichment.wikidata.rejected_qids",
+            "old_value": [
+              "Q371908",
+              "Q383931",
+              "Q986243"
+            ],
+            "new_value": [
+              "Q371908",
+              "Q383931",
+              "Q986243",
+              "Q110465792"
             ]
           }
         ]
