@@ -36,7 +36,14 @@
   "enrichment": {
     "status": "pending",
     "last_run_at": "",
-    "providers": []
+    "providers": [],
+    "wikidata": {
+      "accepted_qid": "",
+      "rejected_qids": [
+        "Q371908"
+      ],
+      "last_reviewed_at": "2026-12-07T07:41:27.792Z"
+    }
   },
   "media": {
     "primary_photo_id": "",
@@ -47,8 +54,8 @@
     "environment": "production",
     "created_at": "2026-12-03T07:23:17.723Z",
     "created_from_submission_id": "SUB-20261203-065759-79DB48",
-    "updated_at": "2026-12-07T06:49:50.376Z",
-    "updated_by": "web-ui",
+    "updated_at": "2026-12-07T07:41:27.792Z",
+    "updated_by": "vessel-enrichment",
     "change_history": [
       {
         "changed_at": "2026-12-07T06:49:50.376Z",
@@ -73,6 +80,23 @@
             "field": "operations.home_port",
             "old_value": "",
             "new_value": "Bratislava"
+          }
+        ]
+      },
+      {
+        "changed_at": "2026-12-07T07:41:27.792Z",
+        "changed_by": "vessel-enrichment",
+        "summary": "Wikidata-Kandidat Q371908 als unpassend markiert",
+        "changed_fields": [
+          "enrichment.wikidata.rejected_qids"
+        ],
+        "changes": [
+          {
+            "field": "enrichment.wikidata.rejected_qids",
+            "old_value": [],
+            "new_value": [
+              "Q371908"
+            ]
           }
         ]
       }
