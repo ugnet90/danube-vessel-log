@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T06:50:03.793244Z",
-  "source_updated_at": "2026-12-03T07:23:17.723Z",
+  "generated_at": "2026-12-07T08:00:16.804946Z",
+  "source_updated_at": "2026-12-07T07:59:58.089Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 144,
+    "record_count": 145,
     "vessel_count": 67,
     "date_min": "2026-07-19",
-    "date_max": "2026-12-03",
+    "date_max": "2026-12-07",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -483,6 +483,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000167",
+      "vessel_name": "Albertina",
+      "operator": "",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "SK",
+      "status": "active",
+      "captured_at": "2026-12-07T05:57:19.000Z",
+      "local_date": "2026-12-07",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 0,
+      "hour": 6,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000002",
+      "berth_name": "Schiffsanlegestelle Linz-Nibelungen",
+      "berth_short_name": "Linz-Nibelungen Nr. 12",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 2
+    },
     {
       "vessel_id": "VES-000167",
       "vessel_name": "Albertina",
