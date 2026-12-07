@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T07:23:52.345713Z",
+  "generated_at": "2026-12-07T06:50:20.780618Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -3171,14 +3171,6 @@
           "label": "IMO"
         },
         {
-          "field": "identity.eni",
-          "label": "ENI"
-        },
-        {
-          "field": "classification.flag",
-          "label": "Flagge"
-        },
-        {
           "field": "technical.year_built",
           "label": "Baujahr"
         },
@@ -3217,17 +3209,13 @@
         {
           "field": "operations.cruise_brand",
           "label": "Marke"
-        },
-        {
-          "field": "operations.home_port",
-          "label": "Heimathafen"
         }
       ],
-      "missing_count": 14,
+      "missing_count": 11,
       "lookup": {
         "provider": "wikidata",
         "status": "lookup_error",
-        "error": "Wikidata Action API: maxlag: Waiting for wdqs1016: 7.4666666666667 seconds lagged.",
+        "error": "Wikidata Action API: maxlag: Waiting for wdqs1011: 818.8 seconds lagged.",
         "warnings": [],
         "accepted_qid": "",
         "rejected_qids": [],
