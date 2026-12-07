@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T06:50:20.780618Z",
+  "generated_at": "2026-12-07T07:36:45.558949Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -35,12 +35,12 @@
     "vessels_total": 67,
     "vessels_incomplete": 67,
     "vessels_complete": 0,
-    "candidate_matches": 0,
+    "candidate_matches": 1,
     "matched_no_new_data": 44,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 1,
-    "suggestions_total": 0
+    "lookup_errors": 0,
+    "suggestions_total": 2
   },
   "vessels": [
     {
@@ -3214,12 +3214,195 @@
       "missing_count": 11,
       "lookup": {
         "provider": "wikidata",
-        "status": "lookup_error",
-        "error": "Wikidata Action API: maxlag: Waiting for wdqs1011: 818.8 seconds lagged.",
+        "status": "candidate",
+        "error": "",
         "warnings": [],
         "accepted_qid": "",
         "rejected_qids": [],
-        "candidates": []
+        "candidates": [
+          {
+            "qid": "Q371908",
+            "label": "Albertina",
+            "description": "Kunstmuseum in Wien",
+            "url": "https://www.wikidata.org/wiki/Q371908",
+            "score": 0.95,
+            "confidence": "high",
+            "matched_by": [
+              "name"
+            ],
+            "manually_confirmed": false,
+            "identifiers": {
+              "mmsi": [],
+              "imo": [],
+              "eni": [],
+              "call_sign": []
+            },
+            "instance_of": [
+              "Kunstmuseum"
+            ],
+            "suggestions": [
+              {
+                "field": "technical.year_built",
+                "field_label": "Baujahr",
+                "value": 1776,
+                "display_value": 1776,
+                "property": "P571",
+                "property_label": "inception",
+                "property_url": "https://www.wikidata.org/wiki/Property:P571",
+                "source_url": "https://www.wikidata.org/wiki/Q371908",
+                "confidence": 0.95,
+                "apply_supported": true
+              },
+              {
+                "field": "operations.operator",
+                "field_label": "Betreiber",
+                "value": "Bundesmuseen",
+                "display_value": "Bundesmuseen",
+                "property": "P137",
+                "property_label": "operator",
+                "property_url": "https://www.wikidata.org/wiki/Property:P137",
+                "source_url": "https://www.wikidata.org/wiki/Q371908",
+                "confidence": 0.95,
+                "apply_supported": true
+              }
+            ],
+            "revision_id": 2578366660
+          },
+          {
+            "qid": "Q383931",
+            "label": "Königliche Bibliothek von Belgien",
+            "description": "nationalstaatliche Bibliothek von Belgien",
+            "url": "https://www.wikidata.org/wiki/Q383931",
+            "score": 0.945,
+            "confidence": "high",
+            "matched_by": [
+              "name"
+            ],
+            "manually_confirmed": false,
+            "identifiers": {
+              "mmsi": [],
+              "imo": [],
+              "eni": [],
+              "call_sign": []
+            },
+            "instance_of": [
+              "Föderales Wissenschaftsinstitut",
+              "Nationalbibliothek",
+              "bibliografische Datenbank"
+            ],
+            "suggestions": [
+              {
+                "field": "technical.year_built",
+                "field_label": "Baujahr",
+                "value": 1837,
+                "display_value": 1837,
+                "property": "P571",
+                "property_label": "inception",
+                "property_url": "https://www.wikidata.org/wiki/Property:P571",
+                "source_url": "https://www.wikidata.org/wiki/Q383931",
+                "confidence": 0.945,
+                "apply_supported": true
+              }
+            ],
+            "revision_id": 2576678057
+          },
+          {
+            "qid": "Q986243",
+            "label": "Albertina",
+            "description": "Gemeinde im Bundesstaat Minas Gerais, Brasilien",
+            "url": "https://www.wikidata.org/wiki/Q986243",
+            "score": 0.94,
+            "confidence": "high",
+            "matched_by": [
+              "name"
+            ],
+            "manually_confirmed": false,
+            "identifiers": {
+              "mmsi": [],
+              "imo": [],
+              "eni": [],
+              "call_sign": []
+            },
+            "instance_of": [
+              "Gemeinde (Brasilien)"
+            ],
+            "suggestions": [
+              {
+                "field": "technical.year_built",
+                "field_label": "Baujahr",
+                "value": 1962,
+                "display_value": 1962,
+                "property": "P571",
+                "property_label": "inception",
+                "property_url": "https://www.wikidata.org/wiki/Property:P571",
+                "source_url": "https://www.wikidata.org/wiki/Q986243",
+                "confidence": 0.94,
+                "apply_supported": true
+              }
+            ],
+            "revision_id": 2577679982
+          },
+          {
+            "qid": "Q110465792",
+            "label": "Königliche Bibliothek Albert I",
+            "description": "Bibliotheksgebäude in Brüssel, Belgien",
+            "url": "https://www.wikidata.org/wiki/Q110465792",
+            "score": 0.935,
+            "confidence": "high",
+            "matched_by": [
+              "name"
+            ],
+            "manually_confirmed": false,
+            "identifiers": {
+              "mmsi": [],
+              "imo": [],
+              "eni": [],
+              "call_sign": []
+            },
+            "instance_of": [
+              "Bibliotheksgebäude"
+            ],
+            "suggestions": [
+              {
+                "field": "technical.year_built",
+                "field_label": "Baujahr",
+                "value": 1954,
+                "display_value": 1954,
+                "property": "P571",
+                "property_label": "inception",
+                "property_url": "https://www.wikidata.org/wiki/Property:P571",
+                "source_url": "https://www.wikidata.org/wiki/Q110465792",
+                "confidence": 0.935,
+                "apply_supported": true
+              },
+              {
+                "field": "operations.operator",
+                "field_label": "Betreiber",
+                "value": "Königliche Bibliothek von Belgien",
+                "display_value": "Königliche Bibliothek von Belgien",
+                "property": "P137",
+                "property_label": "operator",
+                "property_url": "https://www.wikidata.org/wiki/Property:P137",
+                "source_url": "https://www.wikidata.org/wiki/Q110465792",
+                "confidence": 0.935,
+                "apply_supported": true
+              },
+              {
+                "field": "operations.owner",
+                "field_label": "Eigentümer",
+                "value": "Gebäuderegie",
+                "display_value": "Gebäuderegie",
+                "property": "P127",
+                "property_label": "owned by",
+                "property_url": "https://www.wikidata.org/wiki/Property:P127",
+                "source_url": "https://www.wikidata.org/wiki/Q110465792",
+                "confidence": 0.935,
+                "apply_supported": true
+              }
+            ],
+            "revision_id": 2457164591
+          }
+        ]
       }
     }
   ]
