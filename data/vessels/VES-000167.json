@@ -18,10 +18,10 @@
   "technical": {
     "year_built": null,
     "shipyard": "",
-    "length_m": null,
-    "width_m": null,
-    "draft_m": null,
-    "passengers": null
+    "length_m": 110,
+    "width_m": 11.4,
+    "draft_m": 1.6,
+    "passengers": 149
   },
   "operations": {
     "operator": "",
@@ -57,8 +57,8 @@
     "environment": "production",
     "created_at": "2026-12-03T07:23:17.723Z",
     "created_from_submission_id": "SUB-20261203-065759-79DB48",
-    "updated_at": "2026-12-07T07:41:54.809Z",
-    "updated_by": "vessel-enrichment",
+    "updated_at": "2026-12-07T07:46:48.299Z",
+    "updated_by": "web-ui",
     "change_history": [
       {
         "changed_at": "2026-12-07T06:49:50.376Z",
@@ -166,6 +166,38 @@
               "Q986243",
               "Q110465792"
             ]
+          }
+        ]
+      },
+      {
+        "changed_at": "2026-12-07T07:46:48.299Z",
+        "changed_by": "web-ui",
+        "changed_fields": [
+          "technical.length_m",
+          "technical.width_m",
+          "technical.draft_m",
+          "technical.passengers"
+        ],
+        "changes": [
+          {
+            "field": "technical.length_m",
+            "old_value": null,
+            "new_value": 110
+          },
+          {
+            "field": "technical.width_m",
+            "old_value": null,
+            "new_value": 11.4
+          },
+          {
+            "field": "technical.draft_m",
+            "old_value": null,
+            "new_value": 1.6
+          },
+          {
+            "field": "technical.passengers",
+            "old_value": null,
+            "new_value": 149
           }
         ]
       }
