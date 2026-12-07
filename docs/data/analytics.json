@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T07:23:36.685397Z",
+  "generated_at": "2026-12-07T06:50:03.793244Z",
   "source_updated_at": "2026-12-03T07:23:17.723Z",
   "timezone": "Europe/Vienna",
   "meta": {
@@ -490,7 +490,7 @@
       "cruise_brand": "",
       "ship_type": "PASSENGER",
       "ship_subtype": "RIVER_CRUISE",
-      "flag": "",
+      "flag": "SK",
       "status": "active",
       "captured_at": "2026-12-03T06:57:32.000Z",
       "local_date": "2026-12-03",
