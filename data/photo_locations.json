@@ -1,8 +1,44 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-03T06:57:32.000Z",
-  "count": 192,
+  "updated_at": "2026-12-07T05:57:53.000Z",
+  "count": 193,
   "photos": [
+    {
+      "photo_id": "PHOTO-DE73F36A7442482EB1C516CADB30AAD4",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261207-075950-2D15D2",
+      "vessel_id": "VES-000167",
+      "vessel_name": "Albertina",
+      "captured_at": "2026-12-07T05:57:53.000Z",
+      "photo_lat": 48.30741166666667,
+      "photo_lon": 14.28522833333333,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 99
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 110,
+      "vessel_width_m": 11.4,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261207-075950-2D15D2"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-DE73F36A7442482EB1C516CADB30AAD4.jpg"
+    },
     {
       "photo_id": "PHOTO-5BB2E990F9C248618A84B5122F1B10E2",
       "source_type": "sighting",
@@ -6598,8 +6634,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 144,
+  "sighting_count": 145,
   "sightings": [
+    {
+      "submission_id": "SUB-20261207-075950-2D15D2",
+      "vessel_id": "VES-000167",
+      "vessel_name": "Albertina",
+      "captured_at": "2026-12-07T05:57:19.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "berth_id",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": null
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 110,
+      "vessel_width_m": 11.4,
+      "direction": "upstream",
+      "photo_count": 2
+    },
     {
       "submission_id": "SUB-20261203-065759-79DB48",
       "vessel_id": "VES-000167",
