@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T07:42:40.123852Z",
+  "generated_at": "2026-12-07T07:47:06.143607Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -36,10 +36,10 @@
     "vessels_incomplete": 67,
     "vessels_complete": 0,
     "candidate_matches": 0,
-    "matched_no_new_data": 44,
+    "matched_no_new_data": 45,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 1,
+    "lookup_errors": 0,
     "suggestions_total": 0
   },
   "vessels": [
@@ -3179,22 +3179,6 @@
           "label": "Werft"
         },
         {
-          "field": "technical.length_m",
-          "label": "Länge"
-        },
-        {
-          "field": "technical.width_m",
-          "label": "Breite"
-        },
-        {
-          "field": "technical.draft_m",
-          "label": "Tiefgang"
-        },
-        {
-          "field": "technical.passengers",
-          "label": "Passagiere"
-        },
-        {
           "field": "operations.operator",
           "label": "Betreiber"
         },
@@ -3211,11 +3195,11 @@
           "label": "Marke"
         }
       ],
-      "missing_count": 11,
+      "missing_count": 7,
       "lookup": {
         "provider": "wikidata",
-        "status": "lookup_error",
-        "error": "Wikidata Action API: maxlag: Waiting for wdqs1011: 870.81666666667 seconds lagged.",
+        "status": "matched_no_new_data",
+        "error": "",
         "warnings": [],
         "accepted_qid": "",
         "rejected_qids": [
