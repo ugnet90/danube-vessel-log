@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T08:00:16.804946Z",
-  "source_updated_at": "2026-12-07T07:59:58.089Z",
+  "generated_at": "2026-12-09T15:18:28.657658Z",
+  "source_updated_at": "2026-12-09T15:18:10.835Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 145,
+    "record_count": 146,
     "vessel_count": 67,
     "date_min": "2026-07-19",
-    "date_max": "2026-12-07",
+    "date_max": "2026-12-09",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -483,6 +483,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000165",
+      "vessel_name": "Riverside Mozart",
+      "operator": "Riverside Luxury Cruises",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "MT",
+      "status": "active",
+      "captured_at": "2026-12-09T15:10:26.000Z",
+      "local_date": "2026-12-09",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 2,
+      "hour": 16,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000004",
+      "berth_name": "Schiffsanlegestelle Linz-Lentos",
+      "berth_short_name": "Linz-Lentos Nr. 14",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 1
+    },
     {
       "vessel_id": "VES-000167",
       "vessel_name": "Albertina",
