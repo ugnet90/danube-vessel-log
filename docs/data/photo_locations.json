@@ -1,8 +1,44 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-07T05:57:53.000Z",
-  "count": 193,
+  "updated_at": "2026-12-09T15:10:26.000Z",
+  "count": 194,
   "photos": [
+    {
+      "photo_id": "PHOTO-34A8B34D51DC4EB5A9C92D2866408CE6",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261209-151802-4D6468",
+      "vessel_id": "VES-000165",
+      "vessel_name": "Riverside Mozart",
+      "captured_at": "2026-12-09T15:10:26.000Z",
+      "photo_lat": 48.30745333333333,
+      "photo_lon": 14.28563,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 84
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 120.6,
+      "vessel_width_m": 22.86,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261209-151802-4D6468"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-34A8B34D51DC4EB5A9C92D2866408CE6.jpg"
+    },
     {
       "photo_id": "PHOTO-DE73F36A7442482EB1C516CADB30AAD4",
       "source_type": "sighting",
@@ -6634,8 +6670,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 145,
+  "sighting_count": 146,
   "sightings": [
+    {
+      "submission_id": "SUB-20261209-151802-4D6468",
+      "vessel_id": "VES-000165",
+      "vessel_name": "Riverside Mozart",
+      "captured_at": "2026-12-09T15:10:26.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 84
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 120.6,
+      "vessel_width_m": 22.86,
+      "direction": "upstream",
+      "photo_count": 1
+    },
     {
       "submission_id": "SUB-20261207-075950-2D15D2",
       "vessel_id": "VES-000167",
