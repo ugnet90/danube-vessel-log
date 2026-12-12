@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-12T15:46:12.126407Z",
+  "generated_at": "2026-12-12T15:52:22.652356Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -35,12 +35,12 @@
     "vessels_total": 68,
     "vessels_incomplete": 68,
     "vessels_complete": 0,
-    "candidate_matches": 1,
+    "candidate_matches": 0,
     "matched_no_new_data": 45,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 0,
-    "suggestions_total": 3
+    "lookup_errors": 1,
+    "suggestions_total": 0
   },
   "vessels": [
     {
@@ -3222,14 +3222,6 @@
           "label": "IMO"
         },
         {
-          "field": "technical.shipyard",
-          "label": "Werft"
-        },
-        {
-          "field": "technical.draft_m",
-          "label": "Tiefgang"
-        },
-        {
           "field": "operations.owner",
           "label": "Eigentümer"
         },
@@ -3240,87 +3232,17 @@
         {
           "field": "operations.cruise_brand",
           "label": "Marke"
-        },
-        {
-          "field": "operations.home_port",
-          "label": "Heimathafen"
         }
       ],
-      "missing_count": 7,
+      "missing_count": 4,
       "lookup": {
         "provider": "wikidata",
-        "status": "candidate",
-        "error": "",
+        "status": "lookup_error",
+        "error": "Wikidata Action API: maxlag: Waiting for wdqs1021: 18.683333333333 seconds lagged.",
         "warnings": [],
-        "accepted_qid": "",
+        "accepted_qid": "Q124256428",
         "rejected_qids": [],
-        "candidates": [
-          {
-            "qid": "Q124256428",
-            "label": "Amadeus Queen",
-            "description": "Flusskreuzfahrtschiff",
-            "url": "https://www.wikidata.org/wiki/Q124256428",
-            "score": 1.0,
-            "confidence": "very_high",
-            "matched_by": [
-              "identity.mmsi",
-              "identity.eni"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [
-                "211115500"
-              ],
-              "imo": [],
-              "eni": [
-                "02337456"
-              ],
-              "call_sign": []
-            },
-            "instance_of": [
-              "Flusskreuzfahrtschiff"
-            ],
-            "suggestions": [
-              {
-                "field": "technical.shipyard",
-                "field_label": "Werft",
-                "value": "Shipyard De Hoop",
-                "display_value": "Shipyard De Hoop",
-                "property": "P176",
-                "property_label": "manufacturer",
-                "property_url": "https://www.wikidata.org/wiki/Property:P176",
-                "source_url": "https://www.wikidata.org/wiki/Q124256428",
-                "confidence": 1.0,
-                "apply_supported": true
-              },
-              {
-                "field": "technical.draft_m",
-                "field_label": "Tiefgang",
-                "value": 1.45,
-                "display_value": 1.45,
-                "property": "P2262",
-                "property_label": "draft",
-                "property_url": "https://www.wikidata.org/wiki/Property:P2262",
-                "source_url": "https://www.wikidata.org/wiki/Q124256428",
-                "confidence": 1.0,
-                "apply_supported": true
-              },
-              {
-                "field": "operations.home_port",
-                "field_label": "Heimathafen",
-                "value": "Passau",
-                "display_value": "Passau",
-                "property": "P532",
-                "property_label": "port of registry",
-                "property_url": "https://www.wikidata.org/wiki/Property:P532",
-                "source_url": "https://www.wikidata.org/wiki/Q124256428",
-                "confidence": 1.0,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 2322031838
-          }
-        ]
+        "candidates": []
       }
     }
   ]
