@@ -17,10 +17,10 @@
   },
   "technical": {
     "year_built": 2018,
-    "shipyard": "",
+    "shipyard": "Shipyard De Hoop",
     "length_m": 135,
     "width_m": 11.4,
-    "draft_m": null,
+    "draft_m": 1.45,
     "passengers": 162
   },
   "operations": {
@@ -28,7 +28,7 @@
     "owner": "",
     "manager": "",
     "cruise_brand": "",
-    "home_port": ""
+    "home_port": "Passau"
   },
   "name_history": [],
   "identifiers_history": [],
@@ -57,12 +57,35 @@
       "added_by": "candidate-catalog",
       "candidate_id": "CAN-DC35A5D4BA27",
       "source_revision_id": "268617530"
+    },
+    {
+      "source_id": "SRC-61D04EAD983F",
+      "provider": "Wikidata",
+      "title": "Wikidata: Amadeus Queen",
+      "url": "https://www.wikidata.org/wiki/Q124256428",
+      "notes": "Manuell geprüfte Übernahme aus der Datenanreicherung.",
+      "fields_used": [
+        "technical.shipyard",
+        "technical.draft_m",
+        "operations.home_port"
+      ],
+      "retrieved_at": "2026-12-12T15:46:12.126407Z",
+      "verified_at": "2026-12-12T15:51:49.208Z",
+      "added_at": "2026-12-12T15:51:49.208Z",
+      "added_by": "vessel-enrichment",
+      "source_revision_id": 2322031838
     }
   ],
   "enrichment": {
     "status": "pending",
     "last_run_at": "",
-    "providers": []
+    "providers": [],
+    "wikidata": {
+      "accepted_qid": "Q124256428",
+      "rejected_qids": [],
+      "accepted_at": "2026-12-12T15:51:49.208Z",
+      "last_reviewed_at": "2026-12-12T15:51:49.208Z"
+    }
   },
   "media": {
     "primary_photo_id": "PHOTO-166C3C13619E4563B827F531D2781174",
@@ -73,9 +96,44 @@
     "environment": "production",
     "created_at": "2026-12-12T15:45:40.815Z",
     "created_from_submission_id": "SUB-20261209-123000-DF3EC4",
-    "updated_at": "2026-12-12T15:45:40.815Z",
-    "updated_by": "web-ui",
+    "updated_at": "2026-12-12T15:51:49.208Z",
+    "updated_by": "vessel-enrichment",
     "created_from_candidate_id": "CAN-DC35A5D4BA27",
-    "candidate_source_revision_id": "268617530"
+    "candidate_source_revision_id": "268617530",
+    "change_history": [
+      {
+        "changed_at": "2026-12-12T15:51:49.208Z",
+        "changed_by": "vessel-enrichment",
+        "summary": "3 Wikidata-Felder aus Q124256428 übernommen",
+        "changed_fields": [
+          "technical.shipyard",
+          "technical.draft_m",
+          "operations.home_port",
+          "enrichment.wikidata.accepted_qid"
+        ],
+        "changes": [
+          {
+            "field": "technical.shipyard",
+            "old_value": "",
+            "new_value": "Shipyard De Hoop"
+          },
+          {
+            "field": "technical.draft_m",
+            "old_value": null,
+            "new_value": 1.45
+          },
+          {
+            "field": "operations.home_port",
+            "old_value": "",
+            "new_value": "Passau"
+          },
+          {
+            "field": "enrichment.wikidata.accepted_qid",
+            "old_value": "",
+            "new_value": "Q124256428"
+          }
+        ]
+      }
+    ]
   }
 }
