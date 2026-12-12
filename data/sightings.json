@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T15:18:10.835Z",
+  "updated_at": "2026-12-12T15:45:40.815Z",
   "sightings": [
     {
       "submission_id": "SUB-20261209-151802-4D6468",
@@ -86,6 +86,91 @@
         }
       ],
       "updated_at": "2026-12-09T15:18:10.835Z"
+    },
+    {
+      "submission_id": "SUB-20261209-123000-DF3EC4",
+      "submission_path": "inbox/submissions/2026/12/SUB-20261209-123000-DF3EC4.json",
+      "vessel_id": "VES-000168",
+      "captured_at": "2026-12-09T06:46:15.000Z",
+      "uploaded_at": "2026-12-09T12:30:00.706Z",
+      "reviewed_at": "2026-12-12T15:45:40.815Z",
+      "vessel_name_entered": "Amadeus Queen",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 323
+      },
+      "berth": {
+        "status": "matched",
+        "matched_by": "berth_id",
+        "id": "BER-000001",
+        "name": "Schiffsanlegestelle Linz-Schloss",
+        "short_name": "Linz-Schloss Nr. 11",
+        "station_number": "11",
+        "location_id": "LOC-001",
+        "area_id": "BTA-001",
+        "municipality": "Linz",
+        "country": "Österreich",
+        "river": "Donau",
+        "bank": "right",
+        "relative_to_reference": "upstream",
+        "river_km": 2135.3436,
+        "river_km_text": "2135,3+43,6 m",
+        "facility_type": "Rohrponton",
+        "mooring_order": "max. Breite 13 m",
+        "entry_count": 3,
+        "entry_height": "0,80 m oder 1,50 m",
+        "latitude": 48.3067095,
+        "longitude": 14.2825785,
+        "address": "Obere Donaulände, 4020 Linz",
+        "access_type": "public",
+        "source_url": "https://maps.oberoesterreich.at/",
+        "source_checked_at": "2026-08-24"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "direction": "upstream",
+      "notes": "",
+      "observer_lat": 48.30924166666667,
+      "observer_lon": 14.28383,
+      "photo_lat": 48.30924166666667,
+      "photo_lon": 14.28383,
+      "review_decision": "created",
+      "review_notes": "",
+      "photos": [
+        {
+          "photo_id": "PHOTO-166C3C13619E4563B827F531D2781174",
+          "path": "inbox/photos/2026/12/PHOTO-166C3C13619E4563B827F531D2781174.jpg",
+          "filename": "PHOTO-166C3C13619E4563B827F531D2781174.jpg",
+          "original_filename": "shortcut-photo-01.jpg",
+          "mime_type": "image/jpeg",
+          "size_bytes": 396749,
+          "sequence": 1,
+          "captured_at": "2026-12-09T06:46:15.000Z",
+          "added_at": "",
+          "source": "submission",
+          "notes": "",
+          "metadata_version": 1,
+          "photo_lat": 48.30924166666667,
+          "photo_lon": 14.28383,
+          "location": {
+            "status": "matched",
+            "matched_by": "coordinates",
+            "id": "LOC-001",
+            "area_id": "",
+            "name": "Nibelungenbrücke, Linz",
+            "municipality": "",
+            "country": "Österreich",
+            "distance_m": 323
+          }
+        }
+      ],
+      "updated_at": "2026-12-12T15:45:40.815Z"
     },
     {
       "submission_id": "SUB-20261207-075950-2D15D2",

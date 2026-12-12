@@ -1,7 +1,7 @@
 {
   "schema_version": 4,
   "updated_at": "2026-12-09T15:10:26.000Z",
-  "count": 194,
+  "count": 195,
   "photos": [
     {
       "photo_id": "PHOTO-34A8B34D51DC4EB5A9C92D2866408CE6",
@@ -38,6 +38,42 @@
         "submission_id": "SUB-20261209-151802-4D6468"
       },
       "path": "inbox/photos/2026/12/PHOTO-34A8B34D51DC4EB5A9C92D2866408CE6.jpg"
+    },
+    {
+      "photo_id": "PHOTO-166C3C13619E4563B827F531D2781174",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261209-123000-DF3EC4",
+      "vessel_id": "VES-000168",
+      "vessel_name": "Amadeus Queen",
+      "captured_at": "2026-12-09T06:46:15.000Z",
+      "photo_lat": 48.30924166666667,
+      "photo_lon": 14.28383,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 323
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000001",
+        "name": "Schiffsanlegestelle Linz-Schloss",
+        "short_name": "Linz-Schloss Nr. 11",
+        "station_number": "11"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.4,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261209-123000-DF3EC4"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-166C3C13619E4563B827F531D2781174.jpg"
     },
     {
       "photo_id": "PHOTO-DE73F36A7442482EB1C516CADB30AAD4",
@@ -6670,7 +6706,7 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 146,
+  "sighting_count": 147,
   "sightings": [
     {
       "submission_id": "SUB-20261209-151802-4D6468",
@@ -6698,6 +6734,35 @@
       "alongside_position": 1,
       "vessel_length_m": 120.6,
       "vessel_width_m": 22.86,
+      "direction": "upstream",
+      "photo_count": 1
+    },
+    {
+      "submission_id": "SUB-20261209-123000-DF3EC4",
+      "vessel_id": "VES-000168",
+      "vessel_name": "Amadeus Queen",
+      "captured_at": "2026-12-09T06:46:15.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 323
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000001",
+        "name": "Schiffsanlegestelle Linz-Schloss",
+        "short_name": "Linz-Schloss Nr. 11",
+        "station_number": "11"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.4,
       "direction": "upstream",
       "photo_count": 1
     },
