@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "vessel_id": "VES-000169",
+  "identity": {
+    "name": "Prinzessin Sisi",
+    "former_names": [
+      "Viking Star",
+      "Classica"
+    ],
+    "mmsi": "267132615",
+    "imo": "",
+    "eni": "09948009",
+    "call_sign": "OMZO"
+  },
+  "classification": {
+    "ship_type": "PASSENGER",
+    "ship_subtype": "RIVER_CRUISE",
+    "status": "active",
+    "flag": "MT"
+  },
+  "technical": {
+    "year_built": 2000,
+    "shipyard": "",
+    "length_m": 111.24,
+    "width_m": 11.4,
+    "draft_m": null,
+    "passengers": 160
+  },
+  "operations": {
+    "operator": "SE-Tours",
+    "owner": "",
+    "manager": "",
+    "cruise_brand": "",
+    "home_port": "Valletta"
+  },
+  "name_history": [],
+  "identifiers_history": [],
+  "sources": [
+    {
+      "source_id": "SRC-E33C02EA5F81",
+      "provider": "Wikipedia",
+      "title": "Kandidatenkatalog: Prinzessin Sisi",
+      "url": "https://de.wikipedia.org/wiki/Liste_von_Flusskreuzfahrtschiffen",
+      "notes": "Vorbelegung aus CAN-23B798F6F2AB.",
+      "fields_used": [
+        "identity.name",
+        "identity.former_names",
+        "identity.eni",
+        "classification.ship_type",
+        "classification.ship_subtype",
+        "classification.flag",
+        "technical.year_built",
+        "technical.length_m",
+        "technical.width_m",
+        "technical.passengers",
+        "operations.operator",
+        "operations.home_port"
+      ],
+      "retrieved_at": "",
+      "verified_at": "",
+      "added_at": "2026-12-16T16:51:55.507Z",
+      "added_by": "candidate-catalog",
+      "candidate_id": "CAN-23B798F6F2AB",
+      "source_revision_id": "268617530"
+    }
+  ],
+  "enrichment": {
+    "status": "pending",
+    "last_run_at": "",
+    "providers": []
+  },
+  "media": {
+    "primary_photo_id": "PHOTO-52B5BA15AA454A609A4AC57B870DD2E0",
+    "primary_submission_id": "SUB-20261216-164833-D8D3D2"
+  },
+  "notes": "",
+  "audit": {
+    "environment": "production",
+    "created_at": "2026-12-16T16:51:55.507Z",
+    "created_from_submission_id": "SUB-20261216-164833-D8D3D2",
+    "updated_at": "2026-12-16T16:51:55.507Z",
+    "updated_by": "web-ui",
+    "created_from_candidate_id": "CAN-23B798F6F2AB",
+    "candidate_source_revision_id": "268617530"
+  }
+}
