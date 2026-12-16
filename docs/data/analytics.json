@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T15:46:02.833928Z",
-  "source_updated_at": "2026-12-12T15:45:40.815Z",
+  "generated_at": "2026-12-16T16:52:14.898417Z",
+  "source_updated_at": "2026-12-16T16:51:55.507Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 147,
-    "vessel_count": 68,
+    "record_count": 148,
+    "vessel_count": 69,
     "date_min": "2026-07-19",
-    "date_max": "2026-12-09",
+    "date_max": "2026-12-16",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -238,6 +238,12 @@
         "id": "VES-000118",
         "name": "NickoVision",
         "operator": "",
+        "cruise_brand": ""
+      },
+      {
+        "id": "VES-000169",
+        "name": "Prinzessin Sisi",
+        "operator": "SE-Tours",
         "cruise_brand": ""
       },
       {
@@ -480,6 +486,7 @@
       "Scylla ( Phoenix Reisen )",
       "Scylla (Tauck Tours)",
       "Scylla (VIVA Cruises)",
+      "SE-Tours",
       "SijFa Cruises",
       "Swiss Excellence River Cruise",
       "Thurgau Travel AG",
@@ -489,6 +496,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000169",
+      "vessel_name": "Prinzessin Sisi",
+      "operator": "SE-Tours",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "MT",
+      "status": "active",
+      "captured_at": "2026-12-16T06:02:48.000Z",
+      "local_date": "2026-12-16",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 2,
+      "hour": 7,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000002",
+      "berth_name": "Schiffsanlegestelle Linz-Nibelungen",
+      "berth_short_name": "Linz-Nibelungen Nr. 12",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 3
+    },
     {
       "vessel_id": "VES-000165",
       "vessel_name": "Riverside Mozart",
