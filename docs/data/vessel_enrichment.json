@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T18:55:01.470523Z",
+  "generated_at": "2026-12-17T18:55:28.847192Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -36,10 +36,10 @@
     "vessels_incomplete": 70,
     "vessels_complete": 0,
     "candidate_matches": 0,
-    "matched_no_new_data": 46,
+    "matched_no_new_data": 45,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 2,
+    "lookup_errors": 3,
     "suggestions_total": 0
   },
   "vessels": [
@@ -3271,8 +3271,8 @@
       "missing_count": 4,
       "lookup": {
         "provider": "wikidata",
-        "status": "matched_no_new_data",
-        "error": "",
+        "status": "lookup_error",
+        "error": "Wikidata Action API: maxlag: Waiting for wdqs1019: 37.533333333333 seconds lagged.",
         "warnings": [],
         "accepted_qid": "Q131749090",
         "rejected_qids": [
