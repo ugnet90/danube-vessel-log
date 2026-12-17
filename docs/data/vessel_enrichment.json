@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-16T16:52:36.181422Z",
+  "generated_at": "2026-12-17T18:53:06.305253Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -32,14 +32,14 @@
     "operations.home_port": "Heimathafen"
   },
   "summary": {
-    "vessels_total": 69,
-    "vessels_incomplete": 69,
+    "vessels_total": 70,
+    "vessels_incomplete": 70,
     "vessels_complete": 0,
     "candidate_matches": 1,
     "matched_no_new_data": 45,
     "low_confidence": 0,
     "no_match": 22,
-    "lookup_errors": 1,
+    "lookup_errors": 2,
     "suggestions_total": 2
   },
   "vessels": [
@@ -3518,6 +3518,48 @@
             "revision_id": 2088067949
           }
         ]
+      }
+    },
+    {
+      "vessel_id": "VES-000170",
+      "name": "Emerald Dawn",
+      "environment": "production",
+      "json_path": "data/vessels/VES-000170.json",
+      "missing_fields": [
+        {
+          "field": "identity.imo",
+          "label": "IMO"
+        },
+        {
+          "field": "technical.shipyard",
+          "label": "Werft"
+        },
+        {
+          "field": "technical.draft_m",
+          "label": "Tiefgang"
+        },
+        {
+          "field": "operations.owner",
+          "label": "Eigentümer"
+        },
+        {
+          "field": "operations.manager",
+          "label": "Manager"
+        },
+        {
+          "field": "operations.cruise_brand",
+          "label": "Marke"
+        }
+      ],
+      "missing_count": 6,
+      "lookup": {
+        "provider": "wikidata",
+        "status": "lookup_error",
+        "error": "Wikidata Action API: maxlag: Waiting for wdqs1019: 35.866666666667 seconds lagged.",
+        "warnings": [],
+        "accepted_qid": "",
+        "rejected_qids": [],
+        "candidates": []
       }
     }
   ]
