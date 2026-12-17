@@ -1,8 +1,116 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-16T06:04:03.000Z",
-  "count": 198,
+  "updated_at": "2026-12-17T15:18:04.000Z",
+  "count": 201,
   "photos": [
+    {
+      "photo_id": "PHOTO-B7C6C3830552423E8642E5AFF9616CD6",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261217-154317-8D6D1A",
+      "vessel_id": "VES-000170",
+      "vessel_name": "Emerald Dawn",
+      "captured_at": "2026-12-17T15:18:04.000Z",
+      "photo_lat": 48.30917166666666,
+      "photo_lon": 14.28437833333333,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 296
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.45,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261217-154317-8D6D1A"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-B7C6C3830552423E8642E5AFF9616CD6.jpg"
+    },
+    {
+      "photo_id": "PHOTO-C17633EB6CB8418D9561FEAB1A3E39AA",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261217-154317-8D6D1A",
+      "vessel_id": "VES-000170",
+      "vessel_name": "Emerald Dawn",
+      "captured_at": "2026-12-17T15:16:49.000Z",
+      "photo_lat": 48.30843,
+      "photo_lon": 14.28489666666667,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 205
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.45,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261217-154317-8D6D1A"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-C17633EB6CB8418D9561FEAB1A3E39AA.jpg"
+    },
+    {
+      "photo_id": "PHOTO-AC3452B6277949798632410401059424",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261217-154317-8D6D1A",
+      "vessel_id": "VES-000170",
+      "vessel_name": "Emerald Dawn",
+      "captured_at": "2026-12-17T15:12:46.000Z",
+      "photo_lat": 48.30777166666667,
+      "photo_lon": 14.28761166666667,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 150
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.45,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261217-154317-8D6D1A"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-AC3452B6277949798632410401059424.jpg"
+    },
     {
       "photo_id": "PHOTO-BAA1B2BEA9F7477FA70BCD860A1C33B7",
       "source_type": "sighting",
@@ -6814,8 +6922,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 148,
+  "sighting_count": 149,
   "sightings": [
+    {
+      "submission_id": "SUB-20261217-154317-8D6D1A",
+      "vessel_id": "VES-000170",
+      "vessel_name": "Emerald Dawn",
+      "captured_at": "2026-12-17T15:12:46.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 150
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000004",
+        "name": "Schiffsanlegestelle Linz-Lentos",
+        "short_name": "Linz-Lentos Nr. 14",
+        "station_number": "14"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 135,
+      "vessel_width_m": 11.45,
+      "direction": "upstream",
+      "photo_count": 3
+    },
     {
       "submission_id": "SUB-20261216-164833-D8D3D2",
       "vessel_id": "VES-000169",
