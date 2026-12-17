@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T16:52:14.898417Z",
-  "source_updated_at": "2026-12-16T16:51:55.507Z",
+  "generated_at": "2026-12-17T18:52:23.564697Z",
+  "source_updated_at": "2026-12-17T18:52:02.821Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 148,
-    "vessel_count": 69,
+    "record_count": 149,
+    "vessel_count": 70,
     "date_min": "2026-07-19",
-    "date_max": "2026-12-16",
+    "date_max": "2026-12-17",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -178,6 +178,12 @@
         "id": "VES-000150",
         "name": "Celina",
         "operator": "",
+        "cruise_brand": ""
+      },
+      {
+        "id": "VES-000170",
+        "name": "Emerald Dawn",
+        "operator": "Emerald Waterways",
         "cruise_brand": ""
       },
       {
@@ -496,6 +502,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000170",
+      "vessel_name": "Emerald Dawn",
+      "operator": "Emerald Waterways",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "MT",
+      "status": "active",
+      "captured_at": "2026-12-17T15:12:46.000Z",
+      "local_date": "2026-12-17",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 3,
+      "hour": 16,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000004",
+      "berth_name": "Schiffsanlegestelle Linz-Lentos",
+      "berth_short_name": "Linz-Lentos Nr. 14",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 3
+    },
     {
       "vessel_id": "VES-000169",
       "vessel_name": "Prinzessin Sisi",
