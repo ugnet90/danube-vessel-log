@@ -20,10 +20,10 @@
   },
   "technical": {
     "year_built": 2000,
-    "shipyard": "",
+    "shipyard": "De Merwede",
     "length_m": 111.24,
     "width_m": 11.4,
-    "draft_m": null,
+    "draft_m": 1.5,
     "passengers": 160
   },
   "operations": {
@@ -62,12 +62,34 @@
       "added_by": "candidate-catalog",
       "candidate_id": "CAN-23B798F6F2AB",
       "source_revision_id": "268617530"
+    },
+    {
+      "source_id": "SRC-671C18691A3D",
+      "provider": "Wikidata",
+      "title": "Wikidata: Prinzessin Sisi",
+      "url": "https://www.wikidata.org/wiki/Q131749090",
+      "notes": "Manuell geprüfte Übernahme aus der Datenanreicherung.",
+      "fields_used": [
+        "technical.shipyard",
+        "technical.draft_m"
+      ],
+      "retrieved_at": "2026-12-16T16:52:36.181422Z",
+      "verified_at": "2026-12-17T18:53:47.168Z",
+      "added_at": "2026-12-17T18:53:47.168Z",
+      "added_by": "vessel-enrichment",
+      "source_revision_id": 2332449561
     }
   ],
   "enrichment": {
     "status": "pending",
     "last_run_at": "",
-    "providers": []
+    "providers": [],
+    "wikidata": {
+      "accepted_qid": "Q131749090",
+      "rejected_qids": [],
+      "accepted_at": "2026-12-17T18:53:47.168Z",
+      "last_reviewed_at": "2026-12-17T18:53:47.168Z"
+    }
   },
   "media": {
     "primary_photo_id": "PHOTO-52B5BA15AA454A609A4AC57B870DD2E0",
@@ -78,9 +100,38 @@
     "environment": "production",
     "created_at": "2026-12-16T16:51:55.507Z",
     "created_from_submission_id": "SUB-20261216-164833-D8D3D2",
-    "updated_at": "2026-12-16T16:51:55.507Z",
-    "updated_by": "web-ui",
+    "updated_at": "2026-12-17T18:53:47.168Z",
+    "updated_by": "vessel-enrichment",
     "created_from_candidate_id": "CAN-23B798F6F2AB",
-    "candidate_source_revision_id": "268617530"
+    "candidate_source_revision_id": "268617530",
+    "change_history": [
+      {
+        "changed_at": "2026-12-17T18:53:47.168Z",
+        "changed_by": "vessel-enrichment",
+        "summary": "2 Wikidata-Felder aus Q131749090 übernommen",
+        "changed_fields": [
+          "technical.shipyard",
+          "technical.draft_m",
+          "enrichment.wikidata.accepted_qid"
+        ],
+        "changes": [
+          {
+            "field": "technical.shipyard",
+            "old_value": "",
+            "new_value": "De Merwede"
+          },
+          {
+            "field": "technical.draft_m",
+            "old_value": null,
+            "new_value": 1.5
+          },
+          {
+            "field": "enrichment.wikidata.accepted_qid",
+            "old_value": "",
+            "new_value": "Q131749090"
+          }
+        ]
+      }
+    ]
   }
 }
