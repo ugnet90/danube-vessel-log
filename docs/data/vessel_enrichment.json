@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T18:53:06.305253Z",
+  "generated_at": "2026-12-17T18:55:01.470523Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -35,12 +35,12 @@
     "vessels_total": 70,
     "vessels_incomplete": 70,
     "vessels_complete": 0,
-    "candidate_matches": 1,
-    "matched_no_new_data": 45,
+    "candidate_matches": 0,
+    "matched_no_new_data": 46,
     "low_confidence": 0,
     "no_match": 22,
     "lookup_errors": 2,
-    "suggestions_total": 2
+    "suggestions_total": 0
   },
   "vessels": [
     {
@@ -3256,14 +3256,6 @@
           "label": "IMO"
         },
         {
-          "field": "technical.shipyard",
-          "label": "Werft"
-        },
-        {
-          "field": "technical.draft_m",
-          "label": "Tiefgang"
-        },
-        {
           "field": "operations.owner",
           "label": "Eigentümer"
         },
@@ -3276,248 +3268,20 @@
           "label": "Marke"
         }
       ],
-      "missing_count": 6,
+      "missing_count": 4,
       "lookup": {
         "provider": "wikidata",
-        "status": "candidate",
+        "status": "matched_no_new_data",
         "error": "",
         "warnings": [],
-        "accepted_qid": "",
-        "rejected_qids": [],
-        "candidates": [
-          {
-            "qid": "Q131749090",
-            "label": "Prinzessin Sisi",
-            "description": "Flusskreuzfahrtschiff",
-            "url": "https://www.wikidata.org/wiki/Q131749090",
-            "score": 1.0,
-            "confidence": "very_high",
-            "matched_by": [
-              "identity.eni"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [],
-              "imo": [],
-              "eni": [
-                "09948009"
-              ],
-              "call_sign": []
-            },
-            "instance_of": [
-              "Flusskreuzfahrtschiff"
-            ],
-            "suggestions": [
-              {
-                "field": "technical.shipyard",
-                "field_label": "Werft",
-                "value": "De Merwede",
-                "display_value": "De Merwede",
-                "property": "P176",
-                "property_label": "manufacturer",
-                "property_url": "https://www.wikidata.org/wiki/Property:P176",
-                "source_url": "https://www.wikidata.org/wiki/Q131749090",
-                "confidence": 1.0,
-                "apply_supported": true
-              },
-              {
-                "field": "technical.draft_m",
-                "field_label": "Tiefgang",
-                "value": 1.5,
-                "display_value": 1.5,
-                "property": "P2262",
-                "property_label": "draft",
-                "property_url": "https://www.wikidata.org/wiki/Property:P2262",
-                "source_url": "https://www.wikidata.org/wiki/Q131749090",
-                "confidence": 1.0,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 2332449561
-          },
-          {
-            "qid": "Q14950169",
-            "label": "Viking Star",
-            "description": "Kreuzfahrtschiff",
-            "url": "https://www.wikidata.org/wiki/Q14950169",
-            "score": 0.975,
-            "confidence": "high",
-            "matched_by": [
-              "name"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [
-                "257903000"
-              ],
-              "imo": [
-                "9650418"
-              ],
-              "eni": [],
-              "call_sign": [
-                "LAIW6"
-              ]
-            },
-            "instance_of": [
-              "Kreuzfahrtschiff"
-            ],
-            "suggestions": [
-              {
-                "field": "identity.imo",
-                "field_label": "IMO",
-                "value": "9650418",
-                "display_value": "9650418",
-                "property": "P458",
-                "property_label": "IMO ship number",
-                "property_url": "https://www.wikidata.org/wiki/Property:P458",
-                "source_url": "https://www.wikidata.org/wiki/Q14950169",
-                "confidence": 0.975,
-                "apply_supported": true
-              },
-              {
-                "field": "technical.shipyard",
-                "field_label": "Werft",
-                "value": "Fincantieri",
-                "display_value": "Fincantieri",
-                "property": "P176",
-                "property_label": "manufacturer",
-                "property_url": "https://www.wikidata.org/wiki/Property:P176",
-                "source_url": "https://www.wikidata.org/wiki/Q14950169",
-                "confidence": 0.975,
-                "apply_supported": true
-              },
-              {
-                "field": "technical.draft_m",
-                "field_label": "Tiefgang",
-                "value": 6.6,
-                "display_value": 6.6,
-                "property": "P2262",
-                "property_label": "draft",
-                "property_url": "https://www.wikidata.org/wiki/Property:P2262",
-                "source_url": "https://www.wikidata.org/wiki/Q14950169",
-                "confidence": 0.975,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 1812001226
-          },
-          {
-            "qid": "Q122789074",
-            "label": "Viking Star",
-            "description": "Schiff, Baujahr 1978",
-            "url": "https://www.wikidata.org/wiki/Q122789074",
-            "score": 0.97,
-            "confidence": "high",
-            "matched_by": [
-              "name"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [],
-              "imo": [
-                "7810832"
-              ],
-              "eni": [],
-              "call_sign": []
-            },
-            "instance_of": [
-              "Schiff"
-            ],
-            "suggestions": [
-              {
-                "field": "identity.imo",
-                "field_label": "IMO",
-                "value": "7810832",
-                "display_value": "7810832",
-                "property": "P458",
-                "property_label": "IMO ship number",
-                "property_url": "https://www.wikidata.org/wiki/Property:P458",
-                "source_url": "https://www.wikidata.org/wiki/Q122789074",
-                "confidence": 0.97,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 2021733169
-          },
-          {
-            "qid": "Q122793058",
-            "label": "Viking Star",
-            "description": "Schiff, Baujahr 1981",
-            "url": "https://www.wikidata.org/wiki/Q122793058",
-            "score": 0.965,
-            "confidence": "high",
-            "matched_by": [
-              "name"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [],
-              "imo": [
-                "7909786"
-              ],
-              "eni": [],
-              "call_sign": []
-            },
-            "instance_of": [
-              "Schiff"
-            ],
-            "suggestions": [
-              {
-                "field": "identity.imo",
-                "field_label": "IMO",
-                "value": "7909786",
-                "display_value": "7909786",
-                "property": "P458",
-                "property_label": "IMO ship number",
-                "property_url": "https://www.wikidata.org/wiki/Property:P458",
-                "source_url": "https://www.wikidata.org/wiki/Q122793058",
-                "confidence": 0.965,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 2021633788
-          },
-          {
-            "qid": "Q117073539",
-            "label": "Viking Star",
-            "description": "Schiff, Baujahr 1991",
-            "url": "https://www.wikidata.org/wiki/Q117073539",
-            "score": 0.96,
-            "confidence": "high",
-            "matched_by": [
-              "name"
-            ],
-            "manually_confirmed": false,
-            "identifiers": {
-              "mmsi": [
-                "311592000"
-              ],
-              "imo": [
-                "8821864"
-              ],
-              "eni": [],
-              "call_sign": []
-            },
-            "instance_of": [
-              "Kühlschiff"
-            ],
-            "suggestions": [
-              {
-                "field": "identity.imo",
-                "field_label": "IMO",
-                "value": "8821864",
-                "display_value": "8821864",
-                "property": "P458",
-                "property_label": "IMO ship number",
-                "property_url": "https://www.wikidata.org/wiki/Property:P458",
-                "source_url": "https://www.wikidata.org/wiki/Q117073539",
-                "confidence": 0.96,
-                "apply_supported": true
-              }
-            ],
-            "revision_id": 2088067949
-          }
-        ]
+        "accepted_qid": "Q131749090",
+        "rejected_qids": [
+          "Q117073539",
+          "Q122789074",
+          "Q122793058",
+          "Q14950169"
+        ],
+        "candidates": []
       }
     },
     {
