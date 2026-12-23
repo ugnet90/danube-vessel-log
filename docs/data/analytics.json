@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T18:52:23.564697Z",
-  "source_updated_at": "2026-12-17T18:52:02.821Z",
+  "generated_at": "2026-12-23T05:47:48.495399Z",
+  "source_updated_at": "2026-12-23T05:47:24.760Z",
   "timezone": "Europe/Vienna",
   "meta": {
-    "record_count": 149,
-    "vessel_count": 70,
+    "record_count": 150,
+    "vessel_count": 71,
     "date_min": "2026-07-19",
-    "date_max": "2026-12-17",
+    "date_max": "2026-12-22",
     "skipped_record_count": 0
   },
   "dimensions": {
@@ -33,6 +33,12 @@
       {
         "id": "VES-000107",
         "name": "A-ROSA FLORA",
+        "operator": "A-ROSA Flussschiff",
+        "cruise_brand": ""
+      },
+      {
+        "id": "VES-000171",
+        "name": "A-ROSA MIA",
         "operator": "A-ROSA Flussschiff",
         "cruise_brand": ""
       },
@@ -502,6 +508,35 @@
     ]
   },
   "records": [
+    {
+      "vessel_id": "VES-000171",
+      "vessel_name": "A-ROSA MIA",
+      "operator": "A-ROSA Flussschiff",
+      "cruise_brand": "",
+      "ship_type": "PASSENGER",
+      "ship_subtype": "RIVER_CRUISE",
+      "flag": "DE",
+      "status": "active",
+      "captured_at": "2026-12-22T06:02:40.000Z",
+      "local_date": "2026-12-22",
+      "local_month": "2026-12",
+      "local_year": 2026,
+      "weekday": 1,
+      "hour": 7,
+      "location_reference_id": "LOC-001",
+      "location_reference_name": "Nibelungenbrücke, Linz",
+      "location_area_id": "BTA-001",
+      "location_area_name": "Linz",
+      "municipality": "Linz",
+      "country": "Österreich",
+      "berth_id": "BER-000002",
+      "berth_name": "Schiffsanlegestelle Linz-Nibelungen",
+      "berth_short_name": "Linz-Nibelungen Nr. 12",
+      "movement": "moored",
+      "direction": "upstream",
+      "alongside_position": 1,
+      "photo_count": 2
+    },
     {
       "vessel_id": "VES-000170",
       "vessel_name": "Emerald Dawn",
