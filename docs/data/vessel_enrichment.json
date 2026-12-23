@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-17T18:55:28.847192Z",
+  "generated_at": "2026-12-23T05:48:04.075555Z",
   "provider": {
     "id": "wikidata",
     "label": "Wikidata",
@@ -32,15 +32,15 @@
     "operations.home_port": "Heimathafen"
   },
   "summary": {
-    "vessels_total": 70,
-    "vessels_incomplete": 70,
+    "vessels_total": 71,
+    "vessels_incomplete": 71,
     "vessels_complete": 0,
-    "candidate_matches": 0,
+    "candidate_matches": 1,
     "matched_no_new_data": 45,
     "low_confidence": 0,
     "no_match": 22,
     "lookup_errors": 3,
-    "suggestions_total": 0
+    "suggestions_total": 5
   },
   "vessels": [
     {
@@ -3324,6 +3324,146 @@
         "accepted_qid": "",
         "rejected_qids": [],
         "candidates": []
+      }
+    },
+    {
+      "vessel_id": "VES-000171",
+      "name": "A-ROSA MIA",
+      "environment": "production",
+      "json_path": "data/vessels/VES-000171.json",
+      "missing_fields": [
+        {
+          "field": "identity.mmsi",
+          "label": "MMSI"
+        },
+        {
+          "field": "identity.call_sign",
+          "label": "Rufzeichen"
+        },
+        {
+          "field": "technical.shipyard",
+          "label": "Werft"
+        },
+        {
+          "field": "technical.draft_m",
+          "label": "Tiefgang"
+        },
+        {
+          "field": "operations.owner",
+          "label": "Eigentümer"
+        },
+        {
+          "field": "operations.manager",
+          "label": "Manager"
+        },
+        {
+          "field": "operations.cruise_brand",
+          "label": "Marke"
+        }
+      ],
+      "missing_count": 7,
+      "lookup": {
+        "provider": "wikidata",
+        "status": "candidate",
+        "error": "",
+        "warnings": [],
+        "accepted_qid": "",
+        "rejected_qids": [],
+        "candidates": [
+          {
+            "qid": "Q277906",
+            "label": "A-Rosa Mia",
+            "description": "Flusskreuzfahrtschiff",
+            "url": "https://www.wikidata.org/wiki/Q277906",
+            "score": 1.0,
+            "confidence": "very_high",
+            "matched_by": [
+              "identity.imo",
+              "identity.eni"
+            ],
+            "manually_confirmed": false,
+            "identifiers": {
+              "mmsi": [
+                "211160700"
+              ],
+              "imo": [
+                "8979283"
+              ],
+              "eni": [
+                "04801870"
+              ],
+              "call_sign": [
+                "DC5815"
+              ]
+            },
+            "instance_of": [
+              "Schiff"
+            ],
+            "suggestions": [
+              {
+                "field": "identity.mmsi",
+                "field_label": "MMSI",
+                "value": "211160700",
+                "display_value": "211160700",
+                "property": "P587",
+                "property_label": "MMSI",
+                "property_url": "https://www.wikidata.org/wiki/Property:P587",
+                "source_url": "https://www.wikidata.org/wiki/Q277906",
+                "confidence": 1.0,
+                "apply_supported": true
+              },
+              {
+                "field": "identity.call_sign",
+                "field_label": "Rufzeichen",
+                "value": "DC5815",
+                "display_value": "DC5815",
+                "property": "P2317",
+                "property_label": "call sign",
+                "property_url": "https://www.wikidata.org/wiki/Property:P2317",
+                "source_url": "https://www.wikidata.org/wiki/Q277906",
+                "confidence": 1.0,
+                "apply_supported": true
+              },
+              {
+                "field": "technical.shipyard",
+                "field_label": "Werft",
+                "value": "Neptun Werft",
+                "display_value": "Neptun Werft",
+                "property": "P176",
+                "property_label": "manufacturer",
+                "property_url": "https://www.wikidata.org/wiki/Property:P176",
+                "source_url": "https://www.wikidata.org/wiki/Q277906",
+                "confidence": 1.0,
+                "apply_supported": true
+              },
+              {
+                "field": "technical.draft_m",
+                "field_label": "Tiefgang",
+                "value": 1.87,
+                "display_value": 1.87,
+                "property": "P2262",
+                "property_label": "draft",
+                "property_url": "https://www.wikidata.org/wiki/Property:P2262",
+                "source_url": "https://www.wikidata.org/wiki/Q277906",
+                "confidence": 1.0,
+                "apply_supported": true
+              },
+              {
+                "field": "operations.owner",
+                "field_label": "Eigentümer",
+                "value": "A-ROSA Flussschiff",
+                "display_value": "A-ROSA Flussschiff",
+                "property": "P127",
+                "property_label": "owned by",
+                "property_url": "https://www.wikidata.org/wiki/Property:P127",
+                "source_url": "https://www.wikidata.org/wiki/Q277906",
+                "confidence": 1.0,
+                "apply_supported": true
+              }
+            ],
+            "revision_id": 2469916704
+          }
+        ]
       }
     }
   ]
