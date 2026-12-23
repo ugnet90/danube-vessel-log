@@ -1,0 +1,121 @@
+{
+  "schema_version": 15,
+  "submission_id": "SUB-20261223-053330-3BEE80",
+  "uploaded_at": "2026-12-23T05:33:30.439Z",
+  "captured_at": "2026-12-22T06:02:40.000Z",
+  "location": {
+    "status": "matched",
+    "matched_by": "coordinates",
+    "id": "LOC-001",
+    "area_id": "",
+    "name": "Nibelungenbrücke, Linz",
+    "municipality": "",
+    "country": "Österreich",
+    "distance_m": 99
+  },
+  "berth": {
+    "status": "matched",
+    "matched_by": "berth_id",
+    "id": "BER-000002",
+    "name": "Schiffsanlegestelle Linz-Nibelungen",
+    "short_name": "Linz-Nibelungen Nr. 12",
+    "station_number": "12",
+    "location_id": "LOC-001",
+    "area_id": "BTA-001",
+    "municipality": "Linz",
+    "country": "Österreich",
+    "river": "Donau",
+    "bank": "right",
+    "relative_to_reference": "upstream",
+    "river_km": 2135.1955,
+    "river_km_text": "2135,2-4,5 m",
+    "facility_type": "Gitterkahn",
+    "mooring_order": "max. Breite 30 m",
+    "entry_count": 4,
+    "entry_height": "0,85 m, 1,50 m oder 2,10 m",
+    "latitude": 48.3071005,
+    "longitude": 14.284248,
+    "address": "Obere Donaulände, 4020 Linz",
+    "access_type": "public",
+    "source_url": "https://maps.oberoesterreich.at/",
+    "source_checked_at": "2026-08-24"
+  },
+  "movement": "moored",
+  "alongside_position": 1,
+  "direction": "upstream",
+  "vessel_name_entered": "Arosa mia",
+  "notes": "",
+  "observer_lat": 48.30742166666667,
+  "observer_lon": 14.28523333333333,
+  "photos": [
+    {
+      "photo_id": "PHOTO-0ABEC9D12EEA4DF4A4E3A8F518815314",
+      "path": "inbox/photos/2026/12/PHOTO-0ABEC9D12EEA4DF4A4E3A8F518815314.jpg",
+      "filename": "PHOTO-0ABEC9D12EEA4DF4A4E3A8F518815314.jpg",
+      "original_filename": "shortcut-photo-01.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 302597,
+      "sequence": 1,
+      "metadata_version": 1,
+      "captured_at": "2026-12-22T06:02:40.000Z",
+      "photo_lat": 48.30742166666667,
+      "photo_lon": 14.28523333333333,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 99
+      }
+    },
+    {
+      "photo_id": "PHOTO-7EDA401FDB0A4FC3BFFD0E357C264FC7",
+      "path": "inbox/photos/2026/12/PHOTO-7EDA401FDB0A4FC3BFFD0E357C264FC7.jpg",
+      "filename": "PHOTO-7EDA401FDB0A4FC3BFFD0E357C264FC7.jpg",
+      "original_filename": "shortcut-photo-02.jpg",
+      "mime_type": "image/jpeg",
+      "size_bytes": 386162,
+      "sequence": 2,
+      "metadata_version": 1,
+      "captured_at": "2026-12-22T06:03:13.000Z",
+      "photo_lat": 48.30719666666667,
+      "photo_lon": 14.28541166666667,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 73
+      }
+    }
+  ],
+  "workflow": {
+    "status": "new",
+    "auto": {
+      "vessel_match": {
+        "status": "unmatched",
+        "vessel_id": "",
+        "matched_by": "",
+        "candidate_count": 0,
+        "candidate_ids": [],
+        "matched_value": "",
+        "normalized_input": "arosa mia"
+      }
+    },
+    "review": {
+      "reviewed": false,
+      "reviewed_at": "",
+      "vessel_id": "",
+      "decision": "",
+      "notes": ""
+    }
+  },
+  "photo_lat": 48.30742166666667,
+  "photo_lon": 14.28523333333333
+}
