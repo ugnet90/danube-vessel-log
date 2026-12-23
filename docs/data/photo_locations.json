@@ -1,8 +1,80 @@
 {
   "schema_version": 4,
-  "updated_at": "2026-12-17T15:18:04.000Z",
-  "count": 201,
+  "updated_at": "2026-12-22T06:03:13.000Z",
+  "count": 203,
   "photos": [
+    {
+      "photo_id": "PHOTO-7EDA401FDB0A4FC3BFFD0E357C264FC7",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261223-053330-3BEE80",
+      "vessel_id": "VES-000171",
+      "vessel_name": "A-ROSA MIA",
+      "captured_at": "2026-12-22T06:03:13.000Z",
+      "photo_lat": 48.30719666666667,
+      "photo_lon": 14.28541166666667,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 73
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 124.5,
+      "vessel_width_m": 14.4,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261223-053330-3BEE80"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-7EDA401FDB0A4FC3BFFD0E357C264FC7.jpg"
+    },
+    {
+      "photo_id": "PHOTO-0ABEC9D12EEA4DF4A4E3A8F518815314",
+      "source_type": "sighting",
+      "submission_id": "SUB-20261223-053330-3BEE80",
+      "vessel_id": "VES-000171",
+      "vessel_name": "A-ROSA MIA",
+      "captured_at": "2026-12-22T06:02:40.000Z",
+      "photo_lat": 48.30742166666667,
+      "photo_lon": 14.28523333333333,
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 99
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 124.5,
+      "vessel_width_m": 14.4,
+      "relation": {
+        "type": "sighting",
+        "submission_id": "SUB-20261223-053330-3BEE80"
+      },
+      "path": "inbox/photos/2026/12/PHOTO-0ABEC9D12EEA4DF4A4E3A8F518815314.jpg"
+    },
     {
       "photo_id": "PHOTO-B7C6C3830552423E8642E5AFF9616CD6",
       "source_type": "sighting",
@@ -6922,8 +6994,37 @@
       "path": "inbox/photos/2026/07/PHOTO-B46653D517914CDABAC1CB79B628C78C.jpg"
     }
   ],
-  "sighting_count": 149,
+  "sighting_count": 150,
   "sightings": [
+    {
+      "submission_id": "SUB-20261223-053330-3BEE80",
+      "vessel_id": "VES-000171",
+      "vessel_name": "A-ROSA MIA",
+      "captured_at": "2026-12-22T06:02:40.000Z",
+      "location": {
+        "status": "matched",
+        "matched_by": "coordinates",
+        "id": "LOC-001",
+        "area_id": "",
+        "name": "Nibelungenbrücke, Linz",
+        "municipality": "",
+        "country": "Österreich",
+        "distance_m": 99
+      },
+      "berth": {
+        "status": "matched",
+        "id": "BER-000002",
+        "name": "Schiffsanlegestelle Linz-Nibelungen",
+        "short_name": "Linz-Nibelungen Nr. 12",
+        "station_number": "12"
+      },
+      "movement": "moored",
+      "alongside_position": 1,
+      "vessel_length_m": 124.5,
+      "vessel_width_m": 14.4,
+      "direction": "upstream",
+      "photo_count": 2
+    },
     {
       "submission_id": "SUB-20261217-154317-8D6D1A",
       "vessel_id": "VES-000170",
